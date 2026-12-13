@@ -1,2 +1,4 @@
 payload:
   - '+.iptv.4666888.xyz'
+  - '+.10.fast.hidns.vip'
+
