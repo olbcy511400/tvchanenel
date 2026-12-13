@@ -26,5 +26,6 @@ payload:
   - '+.cc.cd'
   - '+.123.rr.kg'
   - '+.img.odbgo.com'
+  - '+.10.fast.hidns.vip'
 
 
