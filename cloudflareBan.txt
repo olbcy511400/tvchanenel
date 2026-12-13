@@ -26,5 +26,6 @@ payload:
   - '+.cc.cd'
   - '+.123.rr.kg'
   - '+.img.odbgo.com'
-
+  - '+.cdn5.163189.xyz'
+  - '+.s.102031.xyz'
 
