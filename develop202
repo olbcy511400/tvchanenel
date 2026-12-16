@@ -511,8 +511,6 @@ https://cdn.qd.je/163189.php?id=viu6
 
 
 
-
-
 #EXTINF:-1 tvg-id="hoy" tvg-name="hoy" http-user-agent="AptvPlayer-UA" group-title="广东地区",hoy
 http://php.jdshipin.com/TVOD/iptv.php?id=hoytv2
 #EXTINF:-1 tvg-id="hoy" tvg-name="hoy" http-user-agent="AptvPlayer-UA" group-title="广东地区",hoy
@@ -523,6 +521,20 @@ https://fast.hidns.vip/163189/hoy78
 https://fast.hidns.vip/163189/hoy
 #EXTINF:-1 tvg-id="hoy" tvg-name="hoy" http-user-agent="AptvPlayer-UA" group-title="广东地区",hoy
 https://cdn.qd.je/163189.php?id=hoy2
+#EXTINF:-1 tvg-id="hoy" tvg-name="hoy" http-user-agent="AptvPlayer-UA" group-title="广东地区",hoy
+http://62.210.89.250:24696/?id=fad293dcfdcf2336
+#EXTINF:-1 tvg-id="hoy" tvg-name="hoy" http-user-agent="AptvPlayer-UA" group-title="广东地区",hoy
+http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
+#EXTINF:-1 tvg-id="hoy" tvg-name="hoy" http-user-agent="AptvPlayer-UA" group-title="广东地区",hoy
+https://cdn.qd.je/163189/hoy
+#EXTINF:-1 tvg-id="hoy" tvg-name="hoy" http-user-agent="AptvPlayer-UA" group-title="广东地区",hoy
+https://cdn.qd.je/163189.php?id=hoy2
+#EXTINF:-1 tvg-id="hoy" tvg-name="hoy" http-user-agent="AptvPlayer-UA" group-title="广东地区",hoy
+https://cdn6.cc.cd/163189/hoy
+#EXTINF:-1 tvg-id="hoy" tvg-name="hoy" http-user-agent="AptvPlayer-UA" group-title="广东地区",hoy
+http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
+
+
 
 
 #EXTINF:-1 tvg-id="NOW爆谷台" tvg-name="NOW爆谷台" http-user-agent="AptvPlayer-UA" group-title="广东地区",NOW爆谷台
