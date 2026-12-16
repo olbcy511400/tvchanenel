@@ -144,7 +144,7 @@ https://cdn6.cc.cd/163189/hlfct
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" http-user-agent="AptvPlayer-UA" group-title="广东地区",翡翠台
 http://r.jdshipin.com/qClQf
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" http-user-agent="AptvPlayer-UA" group-title="广东地区",翡翠台
-http://iptv.4666888.xyz/iptv2A.php?id=28
+http://62.210.89.250:24696/?id=fb5ece9dfba6f986
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" http-user-agent="AptvPlayer-UA" group-title="广东地区",翡翠台
 https://cdn.qd.je/163189.php?id=tvbd
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" http-user-agent="AptvPlayer-UA" group-title="广东地区",翡翠台
@@ -267,6 +267,8 @@ https://cdn.qd.je/163189/fctvtt
 https://cdn.qd.je/163189/jade
  #EXTINF:-1 tvg-id="翡翠台（vps直连）" tvg-name="翡翠台（vps直连）" http-user-agent="AptvPlayer-UA" group-title="广东地区",翡翠台（vps直连）
 https://cdn.qd.je/163189/jade2
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" http-user-agent="AptvPlayer-UA" group-title="广东地区",翡翠台
+http://iptv.4666888.xyz/iptv2A.php?id=28
 
 
 
