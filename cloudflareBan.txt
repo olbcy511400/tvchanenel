@@ -23,8 +23,6 @@ payload:
   - '+.7chaowan.com'
   - '+.e-hentai.org'
   - '+.nbgdsygs.com'
-  - '+.cc.cd'
   - '+.123.rr.kg'
   - '+.img.odbgo.com'
-  - '+.10.fast.hidns.vip'
 
